@@ -1,0 +1,86 @@
+{
+  "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz/",
+  "input_sha256": {
+    "x.tif": "d827a5d2e51035c91da74b5fba4fea55c9df9d8f58c6ec7f534d6012ee2f7b69",
+    "y.tif": "41f1df324572b68450f4da92dcd4598844f602982f1965e5bea67e6de080d664",
+    "z.tif": "b61f8bbcd9cb538f43cd72678fd4d38a25cc1643daa4bcfdd7f2e9954f9a1e81"
+  },
+  "shape": [
+    291,
+    262,
+    3
+  ],
+  "coverage_scope": "Only intact, finite, nonnegative original rings and interiors. Non-overlapping even/odd disjoint tiles for small vs large holes. Nearest grid neighbors of hidden targets define normals for retrospective scoring only.",
+  "3": {
+    "holes": 117,
+    "points": 1053,
+    "methods": {
+      "horizontal": {
+        "rmse_vox": 2.250836926982603,
+        "p95_normal_vox": 4.86576117994572,
+        "max_normal_vox": 10.766201044888616,
+        "fraction_within_3_euclidean": 0.8537511870845205
+      },
+      "vertical": {
+        "rmse_vox": 2.787077449586133,
+        "p95_normal_vox": 5.5454628972212525,
+        "max_normal_vox": 14.467992357792038,
+        "fraction_within_3_euclidean": 0.8024691358024691
+      },
+      "average": {
+        "rmse_vox": 1.9954856086163035,
+        "p95_normal_vox": 4.129359891043313,
+        "max_normal_vox": 8.702125059875067,
+        "fraction_within_3_euclidean": 0.8746438746438746
+      },
+      "harmonic": {
+        "rmse_vox": 1.9783570201723601,
+        "p95_normal_vox": 4.0968546353004465,
+        "max_normal_vox": 8.299174067077194,
+        "fraction_within_3_euclidean": 0.8822412155745489
+      },
+      "coons": {
+        "rmse_vox": 0.8855930425601128,
+        "p95_normal_vox": 1.7994959470831797,
+        "max_normal_vox": 4.3982227698383785,
+        "fraction_within_3_euclidean": 0.9914529914529915
+      }
+    }
+  },
+  "7": {
+    "holes": 113,
+    "points": 5537,
+    "methods": {
+      "horizontal": {
+        "rmse_vox": 5.142504551537695,
+        "p95_normal_vox": 10.35530190074225,
+        "max_normal_vox": 28.73294682593752,
+        "fraction_within_3_euclidean": 0.5972548311359942
+      },
+      "vertical": {
+        "rmse_vox": 7.494100453389288,
+        "p95_normal_vox": 15.434047007492074,
+        "max_normal_vox": 37.839313901777054,
+        "fraction_within_3_euclidean": 0.4200830774787791
+      },
+      "average": {
+        "rmse_vox": 4.932002799423996,
+        "p95_normal_vox": 9.992879721245158,
+        "max_normal_vox": 23.267546699742343,
+        "fraction_within_3_euclidean": 0.5139967491421348
+      },
+      "harmonic": {
+        "rmse_vox": 4.822026771354274,
+        "p95_normal_vox": 9.920915105833704,
+        "max_normal_vox": 23.63578619566726,
+        "fraction_within_3_euclidean": 0.545060502076937
+      },
+      "coons": {
+        "rmse_vox": 2.1713183193699854,
+        "p95_normal_vox": 4.3047326535667745,
+        "max_normal_vox": 14.237744694381705,
+        "fraction_within_3_euclidean": 0.8715911143218349
+      }
+    }
+  }
+}

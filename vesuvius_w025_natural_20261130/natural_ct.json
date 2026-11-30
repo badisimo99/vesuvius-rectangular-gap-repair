@@ -1,0 +1,62 @@
+{
+  "raw_base": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/",
+  "source": "20250108000000-w025_2025010863",
+  "input_sha256": {
+    "x.tif": "ff1f6aad64f3c29194f78b627aec196b534f4746d8cdae240aba9f8ae4fe36fe",
+    "y.tif": "a6850b1923ac23892bfc1e6da5f3aa55680d58e4f6662380564fbc4b5d64d370",
+    "z.tif": "f4b958977c488b6e163c528f43ad04d78328c6ba4fd0e6a6807336fcc9e61625",
+    "meta.json": "f5f367e36f64ea0bda614923c7b620ccc06f2045467a8ad13bd5a8198d08500a"
+  },
+  "valid_retained": 102285,
+  "results": [
+    {
+      "row": 134,
+      "column": 72,
+      "applied_points": 9,
+      "normal_difference_voxels": [
+        0.0,
+        -1.664027452468872,
+        -2.0897858142852783,
+        -1.514288067817688,
+        0.0
+      ],
+      "max_in_plane_difference_voxels": 0.264115571975708,
+      "cross_section_raw_intensity_bounds": [
+        9.923275405492367,
+        254.7684692705323
+      ],
+      "asset": "w025-hole-134-72.png",
+      "sha256": "e7d1e045079989a1de085fff79122b64ec55aca5878d6b36d4e9b4e0910b7681"
+    },
+    {
+      "row": 270,
+      "column": 245,
+      "applied_points": 9,
+      "normal_difference_voxels": [
+        0.0,
+        -0.3011637330055237,
+        -0.10863088071346283,
+        -0.10744378715753555,
+        0.0
+      ],
+      "max_in_plane_difference_voxels": 0.10906901955604553,
+      "cross_section_raw_intensity_bounds": [
+        8.377694757332186,
+        197.00193419850734
+      ],
+      "asset": "w025-hole-270-245.png",
+      "sha256": "8d03210cacf33d2956af21fb56961294460a212abd7399cf2c066357574bde5a"
+    }
+  ],
+  "chunk_sha256": {
+    "0/32/23/18": "6a629746d62cb014f149e85076ad2e69a989e5f66c58183916cd6190ffb66422",
+    "0/32/23/19": "5311b75961f83136442ab570c92941e0a2cee6d3e047dac2408866c5904c29bd",
+    "0/52/33/23": "ee2feb9b1e21583b13ae24e13b07865b1b7fc0c367caf73ed0bcfed0c0c8b86f",
+    "0/52/33/24": "2e699f871fd9577edf5fdd01e128aad54e7dd593e97bad9ef561d8a7e0c4e369",
+    "0/52/34/23": "a56575cd967c329a8d845ca89223fb699da3a6cb2b8c2e0d860d0510565a10c5",
+    "0/52/34/24": "479ff1f784f862adb5bf90a49fdc7ac5dd9a109cc0adc5ecdbc4b913842ac8b7",
+    "0/51/34/23": "61bc86e1ccc528677864dc3757dc987d1a2f3570cd99752f5bceb4f9b3c3ecf7",
+    "0/51/34/24": "a82b8b697a3846f72b7f1a57653f64b21fe26303f226eeedf2774735f508d673"
+  },
+  "filled_vertices": 18
+}
